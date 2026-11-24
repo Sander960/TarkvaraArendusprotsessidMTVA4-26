@@ -1,0 +1,8 @@
+Tee läbi:
+1. Loo fail ja lisa see ajalukku
+2. Muuda faili sisu ja lisa see ajalukku
+3. Loo veel kaks faili
+4. Lisa ajalukku iga fail eraldi
+5. Tee oks ja muuda fail eraldi
+6. Tee masterist teine oks ja muuda sama faili sisu, lisa ajalukku
+7. Merge kõik oksad masterisse (enne master oksale, siis vastupidi)

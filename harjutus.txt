@@ -1,0 +1,3 @@
+nimi: Sander
+rühm: Techno
+huvi: IT
