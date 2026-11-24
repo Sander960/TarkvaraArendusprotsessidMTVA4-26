@@ -1,0 +1,87 @@
+# M-TVA4-26 git harjutused
+
+> Harjutame git käskluseid
+
+1. git init
+1. git add
+1. git commit
+1. git switch
+1. git merge
+1. git branch
+2. git checkout
+
+> uue repo loomine 
+
+"git init"
+"echo ""> failinimi.txt"
+
+>Faili lisamine "stage" 1 
+git add failinimi.txt
+git add . " - lisa kõik muudatused
+
+> koodi kinnitamine "commit"
+
+git commit -a
+
+git commit a- m-
+
+git branch -b
+
+git commit -m "message"
+
+koodiharu loomine ja kasutamine/muutmine
+
+<<<<<< HEAD
+minu tehtud muudatused
+======
+mestitaval harul tehtud muudatused
+>>>>>> mestitav-haru
+```
+
+  Tuleb eemaldada read:
+  - <<<<<< HEAD
+  - ======
+  - \>>>>>> mestitav haru
+
+ülejäänud sisu võib oma äranägemist järgi ümberr kirjutada
+
+teha koodi kinnitus mis sisaldab konflikti lahenduse käigus muudetud faile
+
+veresiooniajaloo kuvamine
+
+`git log`
+
+## Repositooriumi levitamine
+
+> Serveriga ühendamine
+
+" git remote add origin https://serveriAadress/repositooriumiNimi.git"
+
+> Haru ümber nimetamine (kui server eeldab kindlat nime)
+
+"git branch -M main"
+
+> haru serverisse laadimine
+
+"git push -u origin main"
+
+>uue haru serveriga ühendamine 
+
+"git push --set-upstream origin haru-nimi"
+
+> juba ühendatud haru sisu serverist alla laadimine
+
+"git pull"
+
+> juba ühendatud haru sisu serverisse laadimine 
+
+"git push"
+
+> Serveris oleva repositooriumi arvutisse laadimine
+
+"git clone https://serveriAadress/repositooriumiNimi.git"
+
+
+
+
+potential-fishstick website
